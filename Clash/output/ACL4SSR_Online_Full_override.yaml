@@ -1,0 +1,627 @@
+# Mihomo (Clash.Meta) 覆写配置文件
+# 由 Subconverter INI 自动转换生成（适用于 Clash Verge Rev / Mihomo Party / FlClash 等）
+
+proxy-groups:
+  - name: "🚀 节点选择"
+    type: select
+    proxies:
+      - "🥰 allin"
+      - "⭐ SelfHosted"
+      - "🕊️ feiniao"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🏳️‍🌈 其他国家"
+      - "🚀 手动切换"
+      - "DIRECT"
+  - name: "🚀 手动切换"
+    type: select
+    include-all: true
+    filter: ".*"
+  - name: "🥰 allin"
+    type: select
+    proxies:
+      - "⭐ SelfHosted"
+      - "🕊️ feiniao"
+  - name: "⭐ SelfHosted"
+    type: select
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "🥑 feiniao-select"
+    type: select
+    proxies:
+      - "REJECT"
+    include-all: true
+    filter: ".*feiniao.*"
+  - name: "👿 special-sites"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+  - name: "🏳️‍🌈 其他国家"
+    type: select
+    include-all: true
+    exclude-filter: "(dmit|bwg|港|HK|hk|Hong Kong|HongKong|hongkong|日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan|美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|台|新北|彰化|TW|Taiwan|新加坡|狮城|SG|Singapore|KR|Korea|KOR|首尔|韩|韓)"
+  - name: "💬 Ai平台"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "🎮 游戏平台"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "DIRECT"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "🐳 Docker"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🚀 手动切换"
+      - "🕊️ feiniao"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "☣️ ipv6"
+    type: url-test
+    url: "https://byr.pt/"
+    interval: 300
+    timeout: 1000
+    include-all: true
+    filter: "SLFH-.*|.*feiniao - 日本.*"
+  - name: "📺 emby"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH.*RFC.*|SLFH-.*"
+  - name: "📲 电报消息"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "📹 油管视频"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "🎥 奈飞视频"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "📺 巴哈姆特"
+    type: select
+    proxies:
+      - "🇨🇳 台湾节点"
+      - "🚀 节点选择"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*TW.*"
+  - name: "📺 哔哩哔哩"
+    type: select
+    proxies:
+      - "🎯 全球直连"
+      - "🇨🇳 台湾节点"
+      - "🇭🇰 香港节点"
+      - "🚀 手动切换"
+    include-all: true
+    filter: "SLFH-.*TW.*|SLFH-.*HK.*"
+  - name: "🌍 国外媒体"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+      - "DIRECT"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "🌏 国内媒体"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🇨🇳 台湾节点"
+      - "🇭🇰 香港节点"
+      - "🚀 手动切换"
+  - name: "📢 谷歌FCM"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+    include-all: true
+    filter: "SLFH-.*"
+  - name: "Ⓜ️ 微软Bing"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+  - name: "Ⓜ️ 微软云盘"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+  - name: "Ⓜ️ 微软服务"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+  - name: "🍎 苹果服务"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+  - name: "🎶 网易音乐"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+    include-all: true
+    filter: "(网易|音乐|解锁|Music|NetEase)"
+  - name: "🌳 Domestic"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+  - name: "⚡️ Foreign"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "🚀 手动切换"
+      - "DIRECT"
+  - name: "🪐 special-to-home"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+  - name: "🎯 全球直连"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "🚀 节点选择"
+  - name: "🛑 广告拦截"
+    type: select
+    proxies:
+      - "REJECT"
+      - "DIRECT"
+  - name: "🍃 应用净化"
+    type: select
+    proxies:
+      - "REJECT"
+      - "DIRECT"
+  - name: "🐟 漏网之鱼"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "DIRECT"
+      - "🇨🇳 台湾节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 狮城节点"
+      - "🇺🇲 美国节点"
+      - "🇭🇰 香港节点"
+      - "🇰🇷 韩国节点"
+      - "🚀 手动切换"
+  - name: "🇨🇳 台湾节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(台|新北|彰化|TW|Taiwan)"
+  - name: "🇯🇵 日本节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)"
+  - name: "🇸🇬 狮城节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(新加坡|狮城|SG|Singapore)"
+  - name: "🇺🇲 美国节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States)"
+  - name: "🇭🇰 香港节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(港|HK|hk|Hong Kong|HongKong|hongkong)"
+  - name: "🇰🇷 韩国节点"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    include-all: true
+    filter: "(KR|Korea|KOR|首尔|韩|韓)"
+  - name: "🕊️ feiniao-url-test"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "REJECT"
+    include-all: true
+    filter: ".*feiniao.*"
+  - name: "🕊️ feiniao"
+    type: fallback
+    url: "http://www.gstatic.com/generate_204"
+    interval: 120
+    timeout: 1000
+    proxies:
+      - "🥑 feiniao-select"
+      - "🕊️ feiniao-url-test"
+
+rule-providers:
+  A-customize-domestic:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-customize-domestic.list"
+    interval: 86400
+  A-customize-foreign:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-customize-foreign.list"
+    interval: 86400
+  A-customize-ipv6:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-customize-ipv6.list"
+    interval: 86400
+  A-emby:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-emby.list"
+    interval: 86400
+  A-customize-special-site:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-customize-special-site.list"
+    interval: 86400
+  A-customize-special-home:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/patialo/ACL4SSR-fork/master/Clash/A-customize-special-home.list"
+    interval: 86400
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list"
+    interval: 86400
+  UnBan:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list"
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list"
+    interval: 86400
+  GoogleFCM:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleFCM.list"
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list"
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list"
+    interval: 86400
+  Bing:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Bing.list"
+    interval: 86400
+  OneDrive:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/OneDrive.list"
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list"
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list"
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list"
+    interval: 86400
+  AI:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list"
+    interval: 86400
+  OpenAi:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list"
+    interval: 86400
+  NetEaseMusic:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list"
+    interval: 86400
+  Epic:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list"
+    interval: 86400
+  Origin:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Origin.list"
+    interval: 86400
+  Sony:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list"
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Steam.list"
+    interval: 86400
+  Nintendo:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Nintendo.list"
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list"
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list"
+    interval: 86400
+  Bahamut:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list"
+    interval: 86400
+  BilibiliHMT:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BilibiliHMT.list"
+    interval: 86400
+  Bilibili:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list"
+    interval: 86400
+  ChinaMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list"
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list"
+    interval: 86400
+  Docker:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Docker.list"
+    interval: 86400
+  ProxyGFWlist:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list"
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list"
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list"
+    interval: 86400
+  Download:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list"
+    interval: 86400
+
+rules:
+  - "RULE-SET,A-customize-domestic,🌳 Domestic"
+  - "RULE-SET,A-customize-foreign,⚡️ Foreign"
+  - "RULE-SET,A-customize-ipv6,☣️ ipv6"
+  - "RULE-SET,A-emby,📺 emby"
+  - "RULE-SET,A-customize-special-site,👿 special-sites"
+  - "RULE-SET,A-customize-special-home,🪐 special-to-home"
+  - "RULE-SET,LocalAreaNetwork,🎯 全球直连"
+  - "RULE-SET,UnBan,🎯 全球直连"
+  - "RULE-SET,BanAD,🛑 广告拦截"
+  - "RULE-SET,BanProgramAD,🍃 应用净化"
+  - "RULE-SET,GoogleFCM,📢 谷歌FCM"
+  - "RULE-SET,GoogleCN,🎯 全球直连"
+  - "RULE-SET,SteamCN,🎯 全球直连"
+  - "RULE-SET,Bing,Ⓜ️ 微软Bing"
+  - "RULE-SET,OneDrive,Ⓜ️ 微软云盘"
+  - "RULE-SET,Microsoft,Ⓜ️ 微软服务"
+  - "RULE-SET,Apple,🍎 苹果服务"
+  - "RULE-SET,Telegram,📲 电报消息"
+  - "RULE-SET,AI,💬 Ai平台"
+  - "RULE-SET,OpenAi,💬 Ai平台"
+  - "RULE-SET,NetEaseMusic,🎶 网易音乐"
+  - "RULE-SET,Epic,🎮 游戏平台"
+  - "RULE-SET,Origin,🎮 游戏平台"
+  - "RULE-SET,Sony,🎮 游戏平台"
+  - "RULE-SET,Steam,🎮 游戏平台"
+  - "RULE-SET,Nintendo,🎮 游戏平台"
+  - "RULE-SET,YouTube,📹 油管视频"
+  - "RULE-SET,Netflix,🎥 奈飞视频"
+  - "RULE-SET,Bahamut,📺 巴哈姆特"
+  - "RULE-SET,BilibiliHMT,📺 哔哩哔哩"
+  - "RULE-SET,Bilibili,📺 哔哩哔哩"
+  - "RULE-SET,ChinaMedia,🌏 国内媒体"
+  - "RULE-SET,ProxyMedia,🌍 国外媒体"
+  - "RULE-SET,Docker,🐳 Docker"
+  - "RULE-SET,ProxyGFWlist,🚀 节点选择"
+  - "RULE-SET,ChinaDomain,🎯 全球直连"
+  - "RULE-SET,ChinaCompanyIp,🎯 全球直连"
+  - "RULE-SET,Download,🎯 全球直连"
+  - "GEOIP,CN,🎯 全球直连"
+  - "MATCH,🐟 漏网之鱼"
