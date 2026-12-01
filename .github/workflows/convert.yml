@@ -1,0 +1,45 @@
+name: Convert ACL4SSR INI to Mihomo YAML & JS
+
+on:
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - "Clash/config/ACL4SSR_Online_Full.ini"
+      - "scripts/ini_to_mihomo_yaml.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Convert INI to YAML and JS
+        run: |
+          python scripts/ini_to_mihomo_yaml.py \
+            -i Clash/config/ACL4SSR_Online_Full.ini \
+            -o Clash/output/ACL4SSR_Online_Full_override.yaml \
+            --js-output Clash/output/ACL4SSR_Online_Full_override.js
+
+      - name: Commit and push generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Clash/output/ACL4SSR_Online_Full_override.yaml Clash/output/ACL4SSR_Online_Full_override.js
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update generated Mihomo YAML and JS [skip ci]"
+          git push
