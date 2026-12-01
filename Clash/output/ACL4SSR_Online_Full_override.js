@@ -626,15 +626,6 @@ if (
   if (cfg["allow-lan"] === undefined) cfg["allow-lan"] = true;
   if (!cfg.mode) cfg.mode = "rule";
   if (!cfg["log-level"]) cfg["log-level"] = "info";
-  if (!cfg.dns) {
-    cfg.dns = {
-      enable: true,
-      "enhanced-mode": "fake-ip",
-      "fake-ip-range": "198.18.0.1/16",
-      nameserver: ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"],
-      fallback: ["https://1.1.1.1/dns-query", "https://dns.google/dns-query"],
-    };
-  }
   cfg = main(cfg);
   const dumpYaml = ProxyUtils.yaml.dump || ProxyUtils.yaml.safeDump;
   $content = dumpYaml(cfg);
